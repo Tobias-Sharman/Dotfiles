@@ -54,6 +54,10 @@ function M.setup()
 				"ruff_format",
 			},
 
+			rust = {
+				"rustfmt",
+			},
+
 			sh = {
 				"shfmt",
 			},

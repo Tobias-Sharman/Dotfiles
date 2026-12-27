@@ -48,6 +48,19 @@ info "Installing packages from Brewfile..."
 brew bundle --file="$DOTFILES_DIR/dot_config/homebrew/Brewfile"
 
 # -----------------------------------------------------------------------------
+# Rust toolchain (rustup from Homebrew is keg-only)
+# -----------------------------------------------------------------------------
+RUSTUP_BIN="$(brew --prefix rustup)/bin/rustup"
+
+if [[ -x "$RUSTUP_BIN" ]]; then
+	info "Installing Rust stable toolchain and rust-analyzer..."
+	"$RUSTUP_BIN" default stable
+	"$RUSTUP_BIN" component add rust-analyzer clippy rustfmt
+else
+	warn "rustup not found — skipping Rust toolchain install."
+fi
+
+# -----------------------------------------------------------------------------
 # Slang shader compiler (not available via Homebrew)
 # -----------------------------------------------------------------------------
 SLANG_INSTALL_DIR="$HOME/.local/slang"

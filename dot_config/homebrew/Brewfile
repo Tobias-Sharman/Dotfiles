@@ -30,14 +30,16 @@ brew "zsh-syntax-highlighting"
 # -----------------------------------------------------------------------------
 
 brew "cmake"
-brew "ninja"
+brew "gcc"
 brew "llvm"
+brew "ninja"
 
 # -----------------------------------------------------------------------------
 # Languages
 # -----------------------------------------------------------------------------
 
 brew "go"
+brew "rustup"
 brew "uv"
 
 # -----------------------------------------------------------------------------
@@ -55,6 +57,9 @@ brew "kubectl"
 # Ansible
 brew "ansible-language-server"
 brew "ansible-lint"
+
+# Assembly
+brew "asm-lsp"
 
 # Bash
 brew "bash-language-server"

@@ -2,12 +2,14 @@ local capabilities = require("blink.cmp").get_lsp_capabilities()
 
 local servers = {
 	"ansible-language-server",
+	"asm-lsp",
 	"basedpyright",
 	"bash-language-server",
 	"clangd",
 	"docker-language-server",
 	"gopls",
 	"lua-language-server",
+	"rust-analyzer",
 	"slangd",
 	"terraform-ls",
 	-- "nil",
